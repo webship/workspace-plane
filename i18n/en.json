@@ -1,0 +1,17 @@
+[
+  "--install --add-users --sample-content` from a sites folder (dev, test, sandboxes, demos):",
+  ", or with `--runtime kubernetes` on the workspace's kind cluster at the node's address (the image runs as the host user there, and the cache, the queue and the store are the project's own services).",
+  ".ddev.site,",
+  "\"` runs one of Plane's own Django commands in its container,",
+  "` points the dashboard's Plane at the site as that account (a new API key in the plugin's settings, never shown).",
+  "` says what the site is and lists its accounts; `--run \"",
+  "` sets up webship-js with the Plane step pack; `--run` runs the suite.",
+  "`bash cmd-plane-project.sh",
+  "`bash cmd-tools-plane-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "and `--connect",
+  "or with `--runtime docker` or `podman` at http://127.0.0.1:",
+  "Plane",
+  "PLANE",
+  "Plane's all-in-one image (v1.5.1 by default, `--release`) on the project's own PostgreSQL, with Valkey, RabbitMQ and an S3 store beside it, on DDEV at https://"
+]
