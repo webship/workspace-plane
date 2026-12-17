@@ -1,5 +1,9 @@
 # @webship.co/workspace-plane
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-plane) · [GitHub](https://github.com/webship/workspace-plane) · [Issues](https://github.com/webship/workspace-plane/issues) · [Releases](https://github.com/webship/workspace-plane/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/plane) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Plane, the open-source project and work management software (its Community Edition), for the
 [Webship Workspace](https://github.com/webship/workspace), a container-based workspace (DDEV by default). The plugin
 brings:
@@ -26,6 +30,8 @@ bash core/scripts/plugins.sh --activate plane --with-needs
 bash core/scripts/plugins.sh --install plane --with-needs
 bash core/scripts/plugins.sh --configure plane
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require plane --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 ## What it needs
 
@@ -243,6 +249,19 @@ leaves the site as it found it.
 ## Sponsor
 
 Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Plane (the build makes them with its own tools).
+
+| User | Role in Plane | What they can do |
+| --- | --- | --- |
+| `owner` | Admin | Workspace and project settings, members |
+| `member` | Member | Creates and edits work items |
+| `reader` | Guest | Sees and comments on own work items |
+| `stranger` | (no membership) | Refused the project |
+
+Roles as Plane documents them: https://docs.plane.so/core-concepts/workspaces/members
 
 ## License
 
